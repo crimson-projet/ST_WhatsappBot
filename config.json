@@ -1,9 +1,9 @@
 {
   "prefix": "!",
-  "dmAdmin": ["8801xxxxxxxxx"],
+  "dmAdmin": ["243961730040"],
   "gcAdminUid": ["xxxxxxxxxxxxxxx@lid"],
-  "adminName": "ST | Sheikh Tamim",
-  "botName": "STW | BOT",
+  "adminName": "Crimson",
+  "botName": "SLYDE| BOT",
   "prefixUse": true,
   "onlyAdminMode": false,
   "showBanner": true,
@@ -16,7 +16,7 @@
       "url": ""
     }
   },
-  "phoneNumber": "8801xxxxxxxxx",
+  "phoneNumber": "243961730040",
   "timezone": "Asia/Dhaka",
   "reactUnsend": {
     "enabled": true,
